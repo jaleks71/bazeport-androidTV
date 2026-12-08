@@ -1,0 +1,11 @@
+# Copy this file to local.properties (which is ignored by git) and fill in your values.
+
+# Path to your Android SDK
+sdk.dir=/path/to/Android/Sdk
+
+# 32-character client authentication key required by your local server.
+# Can also be provided via the BAZEPORT_AES_KEY environment variable.
+bazeport.aesKey=REPLACE_WITH_32_CHAR_CLIENT_KEY
+
+# Optional: override the default Bazeport server URL (defaults to https://bazeport.tv)
+# bazeport.baseUrl=https://bazeport.tv

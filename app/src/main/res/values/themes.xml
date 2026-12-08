@@ -1,0 +1,8 @@
+<resources>
+    <style name="Theme.BazeportTV" parent="android:Theme.Material.NoActionBar">
+        <item name="android:windowBackground">@android:color/black</item>
+        <item name="android:colorPrimary">#00AEEF</item>
+        <item name="android:colorPrimaryDark">#091929</item>
+        <item name="android:colorAccent">#00AEEF</item>
+    </style>
+</resources>
